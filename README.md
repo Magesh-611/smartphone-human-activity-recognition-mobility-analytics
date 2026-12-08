@@ -206,6 +206,25 @@ Matey-Sanz, M. (2023). *Smartphone and smartwatch inertial measurements from het
 
 https://doi.org/10.5281/zenodo.8398688
 
+
+## Project Files
+
+### Power BI Dashboard
+
+The Power BI dashboard developed for this project includes interactive visualisations and analytical insights into smartphone-based human activity and mobility patterns.
+
+[Download Power BI Dashboard (.pbix)](powerbi/project-2-dhc.pbix)
+
+### SQL Operations
+
+SQL was used for database creation, relational table management, data validation, aggregation and analytical queries.
+
+The SQL scripts used in this project are available below:
+
+1. [Database Creation and Table Design](sql/database-creation-magesh.sql)
+2. [Data Analysis Operations and SQL Queries](sql/data-analysis-operations.sql)
+
+
 ---
 
 **Academic Project | Data Analysis for Healthcare | MSc Digital Health | Technological University of the Shannon, Ireland**
